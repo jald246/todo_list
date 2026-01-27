@@ -1,2 +1,3 @@
-# todo_list
+Github Pages Link:
+https://jald246.github.io/todo_list/
 
